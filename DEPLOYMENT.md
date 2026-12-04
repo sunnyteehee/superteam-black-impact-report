@@ -1,29 +1,24 @@
-# Vercel deployment
+# Deployment ownership and preview
 
-Live production: https://superteam-black-impact-report.vercel.app/
-GitHub: https://github.com/leooblivi/superteam-black-impact-report (public)
+The user (sunnyteehee) is the sole owner of this report. Use only their verified GitHub and Vercel accounts. An existing browser login, repository namespace or deployment URL does not authorize using another person's account. Do not publish to or modify the legacy hosting scope; the user confirmed it belongs to someone else. Do not rename another person's workspace to imply ownership.
 
-## Current workflow — 3 December 2026
+## Verified destination — 4 December 2026
 
-The existing Vercel project is connected to the GitHub repository above. Production branch: main. Pushes to main trigger production builds; other branches receive previews. Do not create a duplicate project or publish the old Q3 baseline.
+- GitHub: https://github.com/sunnyteehee/superteam-black-impact-report
+- Repository owner: sunnyteehee; repository ID: 1482921042.
+- Vercel user: sunnyteehee.
+- Vercel workspace: sunny / sunny-83e5.
+- Vercel team ID: team_jOtZ4Kz7oqjBmZ24sMuywXtL.
+- Current request: online preview for review. Do not update the main website until the user approves.
+- The previous production website remains unchanged during this migration.
 
-- Team: Leonardo / leonardonguyen16 (team_L9Xn5Xh6i7Mv44YxnGX5jQGF).
-- Project: superteam-black-impact-report (prj_LtAViUNcyk4QBQ9SxdTqUFZZz9Xu).
-- GitHub repository ID: 1479119921.
+## Build
+
 - Node: 24.x; package manager: pnpm 10.19.0.
 - Install: pnpm install --frozen-lockfile.
 - Build: pnpm build.
-- Framework preset: Other (null), because this is a static Next.js export.
-- Output: out/. Configuration is committed in vercel.json.
+- Framework preset: Other (null), static Next.js export.
+- Output: out/. Configuration: vercel.json.
 - No environment variables, database or secrets are required.
-- GitHub collaborators can edit the source. Vercel dashboard access is separate; collaborators may need a linked Vercel identity or team access if Vercel requests authorization for their commits.
 
-Verify a deployment reaches READY and check the public URL after pushing. The annual edition covers January–December 2026 and is a year-to-date draft reviewed 3 December. Preserve explicit coverage gaps and partial financial reporting intervals.
-
-## Initial migration
-
-Commit 4c529eec18a502ea34468b9013a4b8818b570e53 contains the full current report, public assets, research and handoff. First Git-sourced production build: dpl_4EjW4NQ5FG72Vt6pcGRdwzrZefBH.
-
-Before Git integration, revision 10 was uploaded as 209 static files (dpl_FJuvPzf6SNx5jA8UVeXsKMSMruTL). That deployment remains a rollback reference. The previous manual upload workflow is superseded by Git deployments.
-
-The old .openai/hosting.json belongs to a legacy Sites project and is not the active host. Local code runs via pnpm dev on port 3000; an earlier port 3002 server served the exported out/ directory. Rebuild before using a static local server.
+Before every deployment verify the authenticated user, team, project, commit and preview target. Verify READY and actual page content before sharing a URL. Never use an old project ID or hosting metadata as a default destination.
