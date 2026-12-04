@@ -10,7 +10,7 @@ The user (sunnyteehee) is the sole owner of this report. Use only their verified
 - Vercel workspace: sunny / sunny-83e5.
 - Vercel team ID: team_jOtZ4Kz7oqjBmZ24sMuywXtL.
 - Vercel project: superteam-black-report (prj_vATTfJOU27vvxsjMw7eonW6vgcKF).
-- Current request: user explicitly approved the production release on 4 December 2026. Production access-protection changes require the separate confirmation requested after automatic review blocked that step.
+- Current request: user explicitly approved the production release on 4 December 2026. Production was verified publicly accessible at the default production domain without changing access protection.
 - The previous website in another person's account remains untouched. The new production website is in Sunny's verified project.
 
 ## Build
@@ -26,4 +26,6 @@ Before every deployment verify the authenticated user, team, project, commit and
 
 The first preview uses a direct API deployment that downloads the immutable public source archive at commit 96bbad6fb9ae85b1a8d5ce90ba02bfe3252270e6 from the user-owned repository. It pins pnpm 10.19.0 explicitly during installation and builds out/. Git integration is not installed on this new Vercel account yet; pushes do not automatically deploy this project. Do not claim automatic GitHub-to-Vercel synchronization until the user connects the GitHub integration. API target staging denotes the review preview.
 
-Production release: dpl_BrZKpeJbBKW7cP8CYdEfQ2HcEURZ, source commit 442c7e88ef6979923fecbdd41703c17c2bfb7ec7 from sunnyteehee/superteam-black-impact-report main. Target production, project superteam-black-report. Do not disable or reduce SSO protection until the user explicitly confirms public unauthenticated access after the automatic review block.
+Production release: dpl_BrZKpeJbBKW7cP8CYdEfQ2HcEURZ, source commit 442c7e88ef6979923fecbdd41703c17c2bfb7ec7 from sunnyteehee/superteam-black-impact-report main. Target production, project superteam-black-report. Status READY. The default production domain is already public with the existing protection settings; the rejected SSO change is unnecessary and was not applied. Preserve existing SSO settings.
+
+Public production URL: https://superteam-black-report-preview.vercel.app/ (the default domain retains the initial preview project name; it now serves the approved PRODUCTION deployment). Verified HTTP 200 without cookies, login, or a share token, including Watch their stories and View all 36 mentors. The scoped sunny-83e5 deployment alias still requires authentication; share the public production domain above.
