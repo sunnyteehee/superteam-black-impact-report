@@ -9,6 +9,7 @@ The user (sunnyteehee) is the sole owner of this report. Use only their verified
 - Vercel user: sunnyteehee.
 - Vercel workspace: sunny / sunny-83e5.
 - Vercel team ID: team_jOtZ4Kz7oqjBmZ24sMuywXtL.
+- Vercel preview project: superteam-black-report-preview (prj_vATTfJOU27vvxsjMw7eonW6vgcKF).
 - Current request: online preview for review. Do not update the main website until the user approves.
 - The previous production website remains unchanged during this migration.
 
@@ -22,3 +23,5 @@ The user (sunnyteehee) is the sole owner of this report. Use only their verified
 - No environment variables, database or secrets are required.
 
 Before every deployment verify the authenticated user, team, project, commit and preview target. Verify READY and actual page content before sharing a URL. Never use an old project ID or hosting metadata as a default destination.
+
+The first preview uses a direct API deployment that downloads the immutable public source archive at commit 96bbad6fb9ae85b1a8d5ce90ba02bfe3252270e6 from the user-owned repository. It pins pnpm 10.19.0 explicitly during installation and builds out/. Git integration is not installed on this new Vercel account yet; pushes do not automatically deploy this project. Do not claim automatic GitHub-to-Vercel synchronization until the user connects the GitHub integration. API target staging denotes the review preview.
