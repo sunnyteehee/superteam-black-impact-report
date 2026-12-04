@@ -889,7 +889,17 @@
     ],
     "conflicts": [
       "Airfoil short description says15%offUI/UXaudit; detail says25%. Confirmbeforepublishing exactdiscount."
-    ]
+    ],
+    "countReview": {
+      "reviewedAt": "2026-12-04",
+      "database": "https://app.notion.com/p/42e35298da934b1883c6fc65f99d5cdf",
+      "view": "view://402d7ce4-2bff-4664-a650-db965907f55e",
+      "sourceRows": 42,
+      "uniqueActiveProviders": 41,
+      "pausedProvidersExcluded": 1,
+      "matchedWebsiteLogos": 41,
+      "basis": "Count distinct active provider names; exclude paused providers. Both database blocks in the public page reference the same data source and are counted once."
+    }
   },
   "artwork": {
     "path": "/artwork/cohort-city-wide-v3.png",
